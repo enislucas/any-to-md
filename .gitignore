@@ -1,0 +1,17 @@
+# Personal data — never publish the user's documents or their conversions
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Local Claude Code settings (machine-specific permission allowlist)
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Scratch / temp / triage working files
+scratch_*
+*.tmp
+*.textlayer.md
